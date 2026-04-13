@@ -1,0 +1,1 @@
+/usr/bin/clang++ CMakeFiles/gitchat_gui.dir/main.cpp.o -o gitchat_gui  libimgui_lib.a _deps/glfw-build/src/libglfw3.a /usr/lib/x86_64-linux-gnu/libGL.so /usr/lib/x86_64-linux-gnu/librt.a -lm -ldl 
